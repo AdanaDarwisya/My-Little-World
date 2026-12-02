@@ -3945,16 +3945,19 @@ grid-column:1; grid-row:auto; justify-self:stretch; max-width:100%;
     border-radius: 10px;
     object-fit: contain;
 }
-/* ABOUT PAGE - VISIBLE PURPLE CIRCLE TAG */
+/* ABOUT ME - SMALLER DECORATIVE NUMBER TAG */
 
-.photo-number {
+.about-page .about-portrait {
+    position: relative;
+}
+
+.about-page .about-portrait .photo-number {
     position: absolute !important;
-    top: 18px !important;
+    top: 15px !important;
     right: 12px !important;
-
-    width: 95px !important;
-    height: 95px !important;
-    padding: 8px !important;
+    width: 75px !important;
+    height: 75px !important;
+    padding: 6px !important;
 
     display: flex !important;
     align-items: center !important;
@@ -3962,18 +3965,24 @@ grid-column:1; grid-row:auto; justify-self:stretch; max-width:100%;
 
     background-color: #59454F !important;
     color: #FFFFFF !important;
-
     border: 2px solid #F3EBDD !important;
     border-radius: 50% !important;
 
-    font-size: 11px !important;
+    font-size: 9px !important;
     font-weight: bold !important;
-    letter-spacing: 1.5px !important;
-    line-height: 1.6 !important;
+    letter-spacing: 1px !important;
+    line-height: 1.5 !important;
     text-align: center !important;
-
     writing-mode: horizontal-tb !important;
-    transform: none !important;
-    z-index: 10 !important;
+    z-index: 5 !important;
     box-sizing: border-box !important;
+}
+
+/* FAMILY PAGE - SMALLER NUMBER CIRCLES */
+
+.family-page .photo-number {
+    width: 58px !important;
+    height: 58px !important;
+    font-size: 10px !important;
+    letter-spacing: 1px !important;
 }
