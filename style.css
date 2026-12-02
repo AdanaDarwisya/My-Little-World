@@ -3945,44 +3945,70 @@ grid-column:1; grid-row:auto; justify-self:stretch; max-width:100%;
     border-radius: 10px;
     object-fit: contain;
 }
-/* ABOUT ME - SMALLER DECORATIVE NUMBER TAG */
+/* =================================
+   SMALL SCRAPBOOK NUMBER BADGES
+   ================================= */
 
-.about-page .about-portrait {
-    position: relative;
-}
+/* ABOUT ME: 01 / THE PERSON */
 
 .about-page .about-portrait .photo-number {
     position: absolute !important;
     top: 15px !important;
     right: 12px !important;
-    width: 75px !important;
-    height: 75px !important;
-    padding: 6px !important;
+
+    width: 62px !important;
+    height: 62px !important;
+    min-width: 62px !important;
+    min-height: 62px !important;
+    max-width: 62px !important;
+    max-height: 62px !important;
+
+    padding: 4px !important;
+    margin: 0 !important;
 
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;
 
-    background-color: #59454F !important;
-    color: #FFFFFF !important;
-    border: 2px solid #F3EBDD !important;
+    box-sizing: border-box !important;
     border-radius: 50% !important;
+    background: #59454F !important;
+    border: 2px solid #F3EBDD !important;
 
-    font-size: 9px !important;
+    color: #FFFFFF !important;
+    font-size: 8px !important;
     font-weight: bold !important;
-    letter-spacing: 1px !important;
+    letter-spacing: 0.8px !important;
     line-height: 1.5 !important;
     text-align: center !important;
     writing-mode: horizontal-tb !important;
-    z-index: 5 !important;
-    box-sizing: border-box !important;
+
+    z-index: 10 !important;
 }
 
-/* FAMILY PAGE - SMALLER NUMBER CIRCLES */
+/* FAMILY: 01, 02, 03 */
 
 .family-page .photo-number {
-    width: 58px !important;
-    height: 58px !important;
-    font-size: 10px !important;
-    letter-spacing: 1px !important;
+    width: 45px !important;
+    height: 45px !important;
+    min-width: 45px !important;
+    min-height: 45px !important;
+    max-width: 45px !important;
+    max-height: 45px !important;
+
+    padding: 3px !important;
+    box-sizing: border-box !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    border-radius: 50% !important;
+    background: #59454F !important;
+    border: 2px solid #F3EBDD !important;
+
+    color: #FFFFFF !important;
+    font-size: 9px !important;
+    font-weight: bold !important;
+    letter-spacing: 0.5px !important;
 }
